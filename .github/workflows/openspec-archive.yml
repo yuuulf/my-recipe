@@ -39,7 +39,7 @@ jobs:
           node-version: 22
 
       - name: Install OpenSpec
-        run: npm install -g @fission-ai/openspec@1.15.0
+        run: npm install -g @fission-ai/openspec@2.3.0
 
       - name: Find the changes this pull request touches
         id: changes
